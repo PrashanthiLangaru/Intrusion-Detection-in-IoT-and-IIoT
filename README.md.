@@ -1,0 +1,134 @@
+Intrusion Detection in IoT and IIoT
+
+📌 Project Overview
+
+The Intrusion Detection in IoT and IIoT project focuses on identifying and detecting malicious activities and security threats in Internet of Things (IoT) and Industrial Internet of Things (IIoT) environments using Machine Learning techniques.
+
+As IoT and IIoT devices continue to grow, protecting connected systems from cyberattacks has become increasingly important. This project aims to analyze network traffic datasets, train machine learning models, and detect potential intrusions to improve network security.
+
+🎯 Objectives
+
+- Analyze IoT and IIoT network traffic datasets.
+- Perform data preprocessing and exploratory data analysis.
+- Identify normal and malicious network activities.
+- Develop machine learning-based intrusion detection models.
+- Evaluate model performance.
+- Provide a platform for testing intrusion detection using sample data.
+
+🛠️ Technologies Used
+
+- Programming Language: Python
+- Machine Learning: Scikit-learn
+- Data Processing: Pandas, NumPy
+- Data Visualization: Matplotlib, Seaborn
+- Web Framework: Flask
+- Frontend: HTML, CSS, JavaScript
+- Development Environment: Jupyter Notebook, VS Code
+
+📂 Project Structure
+
+Intrusion-Detection-in-IoT-and-IIoT/
+│
+├── EdgeIIoT/
+│   ├── DNN-EdgeIIoT-dataset.csv
+│   ├── ML-EdgeIIoT-dataset.csv
+│   └── live_data_training.csv
+│
+├── ToN-IoT/
+│   ├── data.csv
+│   └── data_processed.csv
+│
+├── wustl_iiot_2021/
+│   ├── wustl_iiot_2021.csv
+│   └── data_processed.csv
+│
+├── models/
+│   ├── edgeiiot/
+│   ├── toniot/
+│   └── wustliiot/
+│
+├── TestCases/
+├── templates/
+├── static/
+│
+├── app.py
+├── requirements.txt
+└── README.md
+
+Note: The structure above describes the main project components. Some large datasets and model files may be excluded from the GitHub upload.
+
+📊 Datasets Used
+
+This project works with the following IoT and IIoT datasets:
+
+1. Edge-IIoTset Dataset – Used for analyzing network traffic and identifying different attack activities.
+2. ToN-IoT Dataset – Used for studying IoT and network-based security threats.
+3. WUSTL-IIOT-2021 Dataset – Used for IIoT network traffic analysis and intrusion detection.
+
+⚙️ Installation and Setup
+
+1. Clone the Repository
+
+git clone https://github.com/PrashanthiLangaru/Intrusion-Detection-in-IoT-and-IIoT.git
+
+2. Navigate to the Project Directory
+
+cd Intrusion-Detection-in-IoT-and-IIoT
+
+3. Create a Virtual Environment
+
+python -m venv venv
+
+Activate the environment:
+
+Windows:
+
+venv\Scripts\activate
+
+4. Install Dependencies
+
+pip install -r requirements.txt
+
+5. Run the Application
+
+If the Flask entry point is "app.py", run:
+
+python app.py
+
+Open your browser and navigate to:
+
+http://127.0.0.1:5000/
+
+🔍 Project Features
+
+- IoT and IIoT network traffic analysis.
+- Data preprocessing and feature preparation.
+- Machine learning-based intrusion detection.
+- Trained model integration.
+- Sample test case analysis.
+- Web-based application interface, where configured.
+
+📈 Expected Outcomes
+
+- Identification of suspicious network activities.
+- Classification of network traffic based on trained models.
+- Improved understanding of IoT and IIoT security threats.
+- Machine learning-based support for intrusion detection.
+
+🔮 Future Enhancements
+
+- Real-time network traffic monitoring.
+- Integration of additional machine learning and deep learning models.
+- Improved detection of unknown attacks.
+- Enhanced dashboard and visualization.
+- Deployment in real-world IoT and IIoT environments.
+
+👩‍💻 Author
+
+Prashanthi Langaru
+
+GitHub: "PrashanthiLangaru" (https://github.com/PrashanthiLangaru)
+
+📄 License
+
+This project is developed for educational and academic purposes.
