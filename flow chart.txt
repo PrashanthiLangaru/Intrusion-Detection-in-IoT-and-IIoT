@@ -1,0 +1,53 @@
+1. Importing the packages
+2. Exploring the dataset
+	- EdgeIIoT
+	- ToN-IOT
+	- Wustl-IIOT
+3. Preprocessing
+	- Remove Null values
+	- Remove Duplicates
+	- Remove Outliers
+	- Remove the unnecessary columns
+4. Data visulization	
+	- Correlation Matrix
+	- Sample outcome
+5. Label Encoding
+6. Feature Selection
+	- Seleckbest, chi2
+7. Resampling the data
+	- Oversampling using SMOTE
+	- Undersampling using RandomUndersampler
+8. Input feature stored in X, ouput feature column stored in y
+9. Train-Test split
+10. Build the Models
+	- CNN
+	- DNN
+	- Random Forest
+	- Decision Tree
+	- LightGBM
+	- BaggingClassifier
+	- XGBoost
+	- Voting Classifier ( Boosted DT + Bagging with RF + XGBoost)
+	
+11. Comparing the models with accuracy, precision, recall, f1 score
+12. Comparison Graphs are generated with scores of all models.
+13. Save the best trained model using joblib
+14. XAI used to explain feature dependency
+	- LIME
+	- SHAP
+
+FrontEnd 
+-------- 
+1. Frontend is developed with help of Flask Framework, along with Registration and Login setup with support of Sqlite DB 
+2. For the frontend we used the data for prediction 
+3. User gives input as Feature Values 
+4. The given input is preprocessed for prediction 
+5. Trained model is used for prediction 
+6. Final outcome is displayed through frontend
+
+Extension:
+------------
+in base paper author used different ML model compare and used ensemble model along with balancing technique. 
+
+As an extension, we implemented a Voting Classifier combining Boosted Decision Tree, Bagging with Random Forest, and XGBoost to enhance detection accuracy and model robustness. 
+This ensemble achieved 98.4% accuracy on the ToN-IoT dataset and 98.9% on the WUSTL-IIoT dataset, significantly improving performance. To ensure interpretability, we applied XAI techniques (LIME and SHAP) to explain feature importance and support transparent decision-making in real-world intrusion detection scenarios.

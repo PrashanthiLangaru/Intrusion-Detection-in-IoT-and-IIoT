@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Sign Up</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="../static/css/base.css">
+    <link rel="stylesheet" href="../static/css/vendor.css">
+    <link rel="stylesheet" href="../static/css/main.css">
+    <script src="../static/js/modernizr.js"></script>
+    <link rel="shortcut icon" href="../static/favicon.ico" type="image/x-icon">
+    <link rel="icon" href="../static/favicon.ico" type="image/x-icon">
+</head>
+<body id="top">
+    <!-- preloader -->
+    <div id="preloader">
+        <div id="loader" class="dots-jump">
+            <div></div><div></div><div></div>
+        </div>
+    </div>
+
+    <div class="auth-bg">
+      <section class="signup-card-section">
+        <div class="signup-card animated-card">
+          <h1 class="auth-card__title">Create Your Account</h1>
+          {% if message %}
+          <div class="auth-card__info" style="background:rgba(255,0,0,0.08);color:#e74c3c;">
+            <div class="auth-card__label">{{ message }}</div>
+          </div>
+          {% endif %}
+          <form method="POST" action="/signup" autocomplete="off">
+            <div class="auth-card__row">
+                <div class="auth-card__info">
+                  <label class="auth-card__label" for="user">Username</label>
+                  <input class="auth-card__value" type="text" id="user" name="user" required placeholder="Username">
+                </div>
+                <div class="auth-card__info">
+                  <label class="auth-card__label" for="name">Full Name</label>
+                  <input class="auth-card__value" type="text" id="name" name="name" required placeholder="Full Name">
+                </div>
+            </div>
+            <div class="auth-card__info">
+              <label class="auth-card__label" for="email">Email</label>
+              <input class="auth-card__value" type="email" id="email" name="email" required placeholder="Email">
+            </div>
+            <div class="auth-card__row">
+                <div class="auth-card__info">
+                  <label class="auth-card__label" for="mobile">Mobile</label>
+                  <input class="auth-card__value" type="text" id="mobile" name="mobile" required placeholder="Mobile Number">
+                </div>
+                <div class="auth-card__info">
+                  <label class="auth-card__label" for="password">Password</label>
+                  <input class="auth-card__value" type="password" id="password" name="password" required placeholder="Password">
+                </div>
+            </div>
+            <button class="auth-card__button" type="submit">Sign Up</button>
+          </form>
+          <div class="auth-card__footer">Already have an account? <a href="/login">Sign In</a></div>
+        </div>
+      </section>
+    </div>
+    <script src="../static/js/jquery-3.2.1.min.js"></script>
+    <script src="../static/js/plugins.js"></script>
+    <script src="../static/js/main.js"></script>
+</body>
+</html> 

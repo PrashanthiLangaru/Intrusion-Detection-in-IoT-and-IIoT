@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Sign In</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="../static/css/base.css">
+    <link rel="stylesheet" href="../static/css/vendor.css">
+    <link rel="stylesheet" href="../static/css/main.css">
+    <script src="../static/js/modernizr.js"></script>
+    <link rel="shortcut icon" href="../static/favicon.ico" type="image/x-icon">
+    <link rel="icon" href="../static/favicon.ico" type="image/x-icon">
+</head>
+<body id="top">
+    <!-- preloader -->
+    <div id="preloader">
+        <div id="loader" class="dots-jump">
+            <div></div><div></div><div></div>
+        </div>
+    </div>
+    <div class="auth-bg">
+      <section class="signin-card-section">
+        <div class="signin-card animated-card">
+          <h1 class="auth-card__title">Sign In</h1>
+          <div class="auth-card__desc">Access your IoT/IIoT Intrusion Detection dashboard.</div>
+          {% if message %}
+          <div class="auth-card__info" style="background:rgba(255,0,0,0.08);color:#e74c3c;">
+            <div class="auth-card__label">{{ message }}</div>
+          </div>
+          {% endif %}
+          <form method="POST" action="/signin" autocomplete="off">
+            <div class="auth-card__info">
+              <label class="auth-card__label" for="user">Username</label>
+              <input class="auth-card__value" type="text" id="user" name="user" required placeholder="Username">
+            </div>
+            <div class="auth-card__info">
+              <label class="auth-card__label" for="password">Password</label>
+              <input class="auth-card__value" type="password" id="password" name="password" required placeholder="Password">
+            </div>
+            <button class="auth-card__button" type="submit">Sign In</button>
+          </form>
+          <div class="auth-card__footer">Don't have an account? <a href="/logon">Sign Up</a></div>
+        </div>
+      </section>
+    </div>
+    <script src="../static/js/jquery-3.2.1.min.js"></script>
+    <script src="../static/js/plugins.js"></script>
+    <script src="../static/js/main.js"></script>
+</body>
+</html> 

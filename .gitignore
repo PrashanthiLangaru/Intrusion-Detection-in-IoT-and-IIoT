@@ -1,0 +1,8 @@
+# Large datasets
+EdgeIIoT/DNN-EdgeIIoT-dataset.csv
+wustl_iiot_2021/wustl_iiot_2021.csv
+
+# Large trained models
+models/toniot/model.sav
+models/edgeiiot/model.sav
+models/wustliiot/model.sav
